@@ -1,0 +1,14 @@
+# Crew Configuration
+# Controls the overall crew behavior and execution settings.
+
+crew:
+  name: "research-writing-crew"
+  process: "sequential"
+  verbose: true
+  memory: false
+  cache: true
+
+# Default LLM configuration
+# Override with OPENAI_MODEL_NAME env var or per-agent llm setting
+llm:
+  model: "gpt-4o-mini"

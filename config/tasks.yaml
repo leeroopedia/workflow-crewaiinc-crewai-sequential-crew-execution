@@ -1,0 +1,31 @@
+# Task Configuration
+# Tasks execute in the order listed here (sequential process).
+# Use {variable} syntax for runtime interpolation from kickoff inputs.
+
+research_task:
+  description: >
+    Conduct comprehensive research on {topic}. Identify key trends,
+    major players, recent developments, and potential future directions.
+    Focus on gathering factual, up-to-date information from reliable sources.
+  expected_output: >
+    A detailed research brief containing:
+    - Executive summary (2-3 sentences)
+    - Key findings (at least 5 bullet points)
+    - Major trends and developments
+    - Notable players or contributors
+    - Future outlook
+  agent: researcher
+
+writing_task:
+  description: >
+    Using the research findings provided, write a comprehensive report on {topic}.
+    The report should be well-organized with clear sections, engaging prose,
+    and actionable insights. Target audience is business professionals.
+  expected_output: >
+    A polished report (500-800 words) with:
+    - Compelling title
+    - Executive summary
+    - Main body with clear sections
+    - Key takeaways
+    - Conclusion with forward-looking perspective
+  agent: writer
